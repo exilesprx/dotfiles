@@ -7,6 +7,7 @@ alias pac-clean='sudo pacman -Qdt | sudo pacman -Rns -'
 alias diff='diff -u --color'
 alias df='df -h -x tmpfs -x devtmpfs -x squashfs'
 alias extip='curl icanhazip.com'
+alias lg='lazygit'
 
 if command -v eza &>/dev/null; then
     alias ls='eza --icons=always --color=always'
