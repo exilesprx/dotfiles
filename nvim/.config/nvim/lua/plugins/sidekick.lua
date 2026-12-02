@@ -1,6 +1,7 @@
 return {
   {
-    "folke/sidekick.nvim",
+    "exilesprx/sidekick.nvim",
+    branch = "fix/zellij-session-id-env",
     opts = {
       nes = { enabled = true },
       cli = {
